@@ -1,91 +1,97 @@
-**HR Analytics – Employee Attrition Analysis
-**
-**Project Overview
-**
-This project analyzes employee attrition patterns using HR workforce data to identify employee segments and workplace factors associated with higher employee turnover.
+# 📊 HR Analytics – Employee Attrition Analysis
 
-The objective is to help HR understand workforce trends, identify potential retention challenges and support data-driven decision-making.
+**An end-to-end HR Analytics project using MySQL, Power BI, DAX and Power Query to explore employee attrition patterns and identify potential employee retention challenges.**
 
-Business Problem
+---
 
-The HR department wants to understand:
+## 📌 Project Overview
 
-Which departments and job roles experience higher attrition?
+Employee attrition can create challenges for organizations, including increased recruitment costs, workload pressure on existing employees and disruption to business operations.
 
-Are employees in their early tenure more likely to leave?
+This project analyzes HR workforce data to identify employee segments and workplace factors associated with higher attrition. The goal is to provide HR teams with meaningful insights that can support data-driven retention strategies.
 
-How is overtime associated with employee attrition?
+## 🎯 Business Objectives
 
-How do job satisfaction and work-life balance relate to attrition?
+The analysis focuses on answering the following business questions:
 
-Which employee segments may require further retention investigation?
+- Which departments and job roles have higher employee attrition?
+- Are employees with shorter company tenure more likely to leave?
+- How is overtime associated with employee attrition?
+- How do job satisfaction and work-life balance relate to attrition?
+- Which employee groups may require further retention investigation?
 
-Tools & Technologies
+## 🛠️ Tools & Technologies
 
-Power BI: Interactive dashboard development
+| Tool | Purpose |
+|---|---|
+| **Power BI** | Interactive dashboard development and data visualization |
+| **MySQL** | Data analysis, aggregations, CTEs, subqueries and views |
+| **DAX** | Measures, calculated columns and KPI calculations |
+| **Power Query** | Data cleaning and transformation |
+| **Excel** | Initial data inspection |
 
-SQL (MySQL): Data analysis, aggregations, CTEs, subqueries and views
+## 🔄 Project Workflow
 
-DAX: Measures and calculated columns
+1. **Data Understanding:** Explored the HR dataset and reviewed its structure.
+2. **Data Cleaning:** Checked data types, missing values, duplicates and data quality using Power Query.
+3. **SQL Analysis:** Performed exploratory analysis using MySQL to examine attrition across different employee segments.
+4. **SQL Views:** Created reusable views for department, job role, demographic, workplace, salary and tenure analysis.
+5. **DAX Calculations:** Developed measures and calculated columns for workforce KPIs and attrition metrics.
+6. **Dashboard Development:** Built an interactive two-page Power BI dashboard.
+7. **Business Insights:** Interpreted the findings and identified areas for further HR investigation.
 
-Power Query: Data cleaning and transformation
+## 📊 Power BI Dashboard
 
-Excel: Data inspection and preparation
+### Page 1 – Attrition Overview
 
-Project Workflow
+Provides a high-level overview of workforce KPIs, including total employees, active employees, employees who left and overall attrition rate.
 
-Data understanding and profiling
+![Attrition Overview](images/attrition-overview.png)
 
-Data cleaning and transformation using Power Query
+### Page 2 – Employee Attrition Drivers
 
-SQL-based exploratory analysis
+Explores employee attrition across job roles, departments, demographics, income groups, job satisfaction, tenure and workplace factors.
 
-Creation of SQL views for key HR metrics
+![Employee Attrition Drivers](images/employee-attrition-drivers.png)
 
-DAX measures and calculated columns
+## 🔍 Key Findings
 
-Interactive Power BI dashboard development
+| Area | Key Finding |
+|---|---|
+| **Overall Attrition** | Overall employee attrition rate is 16.12%. |
+| **Overtime** | Employees working overtime have a 30.53% attrition rate, compared with 10.44% for employees not working overtime. |
+| **Early Tenure** | Employees with 0–2 years of company tenure have a 29.82% attrition rate. |
+| **Job Role** | Sales Representatives have the highest job-role attrition rate at 39.76%. |
+| **Job Satisfaction** | Employees with a job satisfaction score of 1 have a 22.84% attrition rate. |
 
-Business insights and HR recommendations
+## 💡 Business Recommendations
 
-Key Findings
+Based on the analysis, HR could investigate the following areas:
 
-Overall employee attrition rate: 16.12%.
+- **Workload Management:** Review overtime patterns and workload distribution to identify potential employee well-being concerns.
+- **Employee Onboarding:** Evaluate onboarding experiences, training and support for employees in their first two years.
+- **Role-Based Retention:** Investigate retention challenges within job roles with higher attrition rates, particularly Sales Representatives.
+- **Employee Satisfaction:** Gather feedback from employees reporting lower job satisfaction to identify opportunities for improvement.
 
-Employees working overtime had a 30.53% attrition rate, compared with 10.44% among employees not working overtime.
+*Note: These findings highlight associations, not proven causes of employee attrition. Further investigation would be required before drawing causal conclusions.*
 
-Employees with 0–2 years of tenure had the highest tenure-group attrition rate at 29.82%.
+## 📂 Dataset
 
-Sales Representatives had the highest job-role attrition rate at 39.76%.
+**IBM HR Analytics Employee Attrition & Performance Dataset**
 
-Employees with job satisfaction score 1 had a 22.84% attrition rate.
+The dataset contains employee-level HR information used to explore workforce trends and attrition patterns.
 
-Dashboard Pages
+## 👩‍💻 Skills Demonstrated
 
-Page 1 – HR Overview
+- SQL querying and data analysis
+- Data cleaning and transformation
+- MySQL views and aggregations
+- DAX measures and calculated columns
+- Power BI dashboard development
+- Exploratory data analysis
+- Business insight generation
+- Data storytelling and recommendations
 
-Workforce KPIs and an overview of employee attrition.
+---
 
-Page 2 – Employee Attrition Analysis
-
-Analysis of attrition by department, job role, gender, income, job satisfaction, tenure and business travel.
-
-Business Recommendations
-
-Review workload distribution and overtime patterns.
-
-Investigate onboarding and early-tenure employee experiences.
-
-Examine retention challenges within high-attrition job roles.
-
-Review employee satisfaction and workplace feedback.
-
-These recommendations identify areas for further investigation. The observed relationships do not establish causation.
-
-Dataset
-
-IBM HR Analytics Employee Attrition & Performance dataset.
-
-Project Status
-
-Dashboard development and analysis completed; final documentation and portfolio presentation in progress.
+**Project Focus:** Turning HR data into actionable workforce insights.
