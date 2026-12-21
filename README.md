@@ -46,13 +46,13 @@ The analysis focuses on answering the following business questions:
 
 Provides a high-level overview of workforce KPIs, including total employees, active employees, employees who left and overall attrition rate.
 
-![Attrition Overview](Screenshot- Attrition Overview.png)
+![Attrition Overview](Screenshot-%20Attrition%20Overview.png)
 
 ### Page 2 – Employee Attrition Drivers
 
 Explores employee attrition across job roles, departments, demographics, income groups, job satisfaction, tenure and workplace factors.
 
-![Employee Attrition Drivers](Screenshot-Employee Attrition Drivers.png)
+![Employee Attrition Drivers](Screenshot-Employee%20Attrition%20Drivers.png)
 
 ## 🔍 Key Findings
 
